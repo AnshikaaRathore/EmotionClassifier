@@ -1,0 +1,10 @@
+{
+    "max_length": 60,
+    "max_vocab_size": 2000,
+    "total_words": 7273,
+    "classes": [
+        "anger",
+        "fear",
+        "joy"
+    ]
+}
